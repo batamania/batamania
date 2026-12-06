@@ -7,6 +7,9 @@ Kami membuat game browser gratis untuk pemain Indonesia, dan rumahnya ada di **i
 Game strategi + RPG pixel 2D berlatar Batam tempo dulu. Bangun kampung, latih tokoh, gabung armada, dan jelajahi
 tujuh pulau Barelang. Main di browser HP/PC, bisa dipasang sebagai aplikasi.
 
+Ada juga mode kota: **[Batam Raya](https://indowebster.com/main/tujuh-pulau/batam-raya/)** (bangun kota dari pulau kosong) dan **Batam Cakrawala** (kelola dan
+renovasi Pulau Batam yang sudah jadi, tempat-tempatnya di posisi asli).
+
 [![Negeri Tujuh Pulau](https://raw.githubusercontent.com/batamania/negeri-tujuh-pulau/main/media/shot-1-kampung.png)](https://github.com/batamania/negeri-tujuh-pulau)
 
 **[▶ Main](https://indowebster.com/main/tujuh-pulau/)** ·
@@ -24,6 +27,12 @@ susun huruf, survei 100 orang, psikotes, kamus daerah, tebak merek dan artis, da
 kumpulkan poin, dan rebut peringkat mingguan. Poinnya hanya untuk gengsi, bukan judi.
 
 **[▶ Masuk ruang kuis](https://indowebster.com/main/kuis/)**
+
+### 🕹️ Arkade
+
+17 game kecil yang bisa dimainkan sebentar, dan hadiahnya masuk ke kampung Negeri Tujuh Pulau.
+
+**[▶ Main arkade](https://indowebster.com/main/)**
 
 ### 💬 Forum IDWS
 
