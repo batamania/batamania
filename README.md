@@ -1,0 +1,33 @@
+## Halo, ini batamania 👋
+
+Kami membuat game browser gratis untuk pemain Indonesia, dan rumahnya ada di **indowebster.com**.
+
+### 🏝️ Negeri Tujuh Pulau
+
+Game strategi + RPG pixel 2D berlatar Batam tempo dulu. Bangun kampung, latih tokoh, gabung armada, dan jelajahi
+tujuh pulau Barelang. Main di browser HP/PC, bisa dipasang sebagai aplikasi.
+
+[![Negeri Tujuh Pulau](https://raw.githubusercontent.com/batamania/negeri-tujuh-pulau/main/media/shot-1-kampung.png)](https://github.com/batamania/negeri-tujuh-pulau)
+
+**[▶ Main](https://indowebster.com/main/tujuh-pulau/)** ·
+[Unduh desktop](https://indowebster.com/download/ntp/) ·
+[Trailer](https://youtu.be/DrlzfYYV-XQ) ·
+[Info lengkap](https://github.com/batamania/negeri-tujuh-pulau)
+
+### 🧠 Kuis IDWS
+
+Ruang kuis live ala channel IRC jaman warnet, dengan host bot **IDWS**. Ada puluhan jenis permainan: tebak kata,
+susun huruf, survei 100 orang, psikotes, kamus daerah, tebak merek dan artis, dan lainnya. Main bareng secara real-time,
+kumpulkan poin, dan rebut peringkat mingguan. Poinnya hanya untuk gengsi, bukan judi.
+
+**[▶ Masuk ruang kuis](https://indowebster.com/main/kuis/)**
+
+### 💬 Forum IDWS
+
+Tempat ngobrol komunitas Indowebster sejak era warnet: diskusi game, info event, dan laporan bug.
+
+**[forum.idws.id](https://forum.idws.id/)**
+
+---
+
+<sub>Satu akun dipakai di Negeri Tujuh Pulau, Kuis IDWS, dan arkade indowebster.com.</sub>
