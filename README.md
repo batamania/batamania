@@ -12,6 +12,9 @@ tujuh pulau Barelang. Main di browser HP/PC, bisa dipasang sebagai aplikasi.
 **[▶ Main](https://indowebster.com/main/tujuh-pulau/)** ·
 [Unduh desktop](https://indowebster.com/download/ntp/) ·
 [Trailer](https://youtu.be/DrlzfYYV-XQ) ·
+[Ulasan](https://batam.co.id/teknologi/negeri-tujuh-pulau-game-pixel-barelang/) ·
+[Wiki](https://negeritujuhpulau.fandom.com/id/wiki/Negeri_Tujuh_Pulau) ·
+[Forum NTP](https://forum.idws.id/forums/negeri-tujuh-pulau.756/) ·
 [Info lengkap](https://github.com/batamania/negeri-tujuh-pulau)
 
 ### 🧠 Kuis IDWS
