@@ -13,7 +13,7 @@ per 5 Desember 2026, dengan peta, warga, listrik dan air dari data nyata, lalu k
 [![Negeri Tujuh Pulau](https://raw.githubusercontent.com/batamania/negeri-tujuh-pulau/main/media/shot-1-kampung.png)](https://github.com/batamania/negeri-tujuh-pulau)
 
 **[▶ Main](https://indowebster.com/main/tujuh-pulau/)** ·
-[Unduh desktop](https://indowebster.com/download/ntp/) ·
+[Unduh desktop](https://github.com/batamania/negeri-tujuh-pulau/releases/latest) ·
 [Trailer](https://youtu.be/DrlzfYYV-XQ) ·
 [Ulasan](https://batam.co.id/teknologi/negeri-tujuh-pulau-game-pixel-barelang/) ·
 [Wiki](https://negeritujuhpulau.fandom.com/id/wiki/Negeri_Tujuh_Pulau) ·
